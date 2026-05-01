@@ -153,7 +153,7 @@ export default function Contact() {
                 {
                   icon: "📞",
                   title: "Phone",
-                  info: "+234 (0) 800 000 0000",
+                  info: "08100033105",
                 },
                 {
                   icon: "📧",

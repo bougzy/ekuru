@@ -192,7 +192,7 @@ export default function WhyUs() {
               Get Free Quote
             </a>
             <a
-              href="tel:+2348000000000"
+              href="tel:+2348100033105"
               style={{
                 background: "rgba(255,255,255,0.05)",
                 color: "#4eca82",
